@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawlicious - Personalized Pet Meals & Celebrations</title>
+    <meta name="description"
+        content="Pawlicious offers customized pet meals, birthday celebrations, and specialty cakes for your beloved pets. Premium, personalized nutrition for dogs and cats.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Pawlicious Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#birthday">Celebrations</a></li>
+                <li><a href="#cakes">Cakes</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <button class="cart-btn" id="cartBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="paw-icon">🐾</span>
+                Personalized Meals for Your Beloved Pets
+            </h1>
+            <p class="hero-subtitle">Premium, customized nutrition tailored to your pet's unique needs</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Shop Now</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/packaging.png" alt="Pawlicious Product Packaging">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Why Choose Pawlicious?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🍖</div>
+                    <h3>Customized Meals</h3>
+                    <p>Personalized nutrition plans tailored to your pet's breed, age, and dietary needs</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎂</div>
+                    <h3>Birthday Celebrations</h3>
+                    <p>Make your pet's special day unforgettable with our party packages</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🥩</div>
+                    <h3>Premium Ingredients</h3>
+                    <p>Only the finest, freshest ingredients for your furry family members</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Made with Love</h3>
+                    <p>Every meal is prepared with care and attention to detail</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Plans Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Subscription Meal Plans</h2>
+            <p class="section-subtitle">Fresh, personalized meals delivered to your door</p>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Plans</button>
+                <button class="filter-btn" data-filter="dog">Dog Plans</button>
+                <button class="filter-btn" data-filter="cat">Cat Plans</button>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Dog Subscription Plans -->
+                <div class="product-card subscription-card" data-category="dog">
+                    <div class="subscription-badge">Subscription</div>
+                    <div class="product-image dog-meal-1"></div>
+                    <div class="product-info">
+                        <h3>Premium Chicken Plan</h3>
+                        <p class="product-category">🐕 Dog Food Subscription</p>
+                        <p class="product-description">Fresh chicken, brown rice, and vegetables</p>
+                        <div class="subscription-options">
+                            <label class="subscription-option">
+                                <input type="radio" name="chicken-freq" value="weekly" checked>
+                                <span class="option-label">
+                                    <strong>Weekly</strong>
+                                    <span class="option-price">$12.99/week</span>
+                                </span>
+                            </label>
+                            <label class="subscription-option">
+                                <input type="radio" name="chicken-freq" value="monthly">
+                                <span class="option-label">
+                                    <strong>Monthly</strong>
+                                    <span class="option-price">$45.99/month</span>
+                                </span>
+                            </label>
+                        </div>
+                        <button class="btn-add-cart"
+                            data-product='{"id": 1, "name": "Premium Chicken Plan", "price": 12.99, "frequency": "weekly", "type": "subscription", "category": "dog"}'>Subscribe
+                            Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card subscription-card" data-category="dog">
+                    <div class="subscription-badge">Subscription</div>
+                    <div class="product-image dog-meal-2"></div>
+                    <div class="product-info">
+                        <h3>Beef & Sweet Potato Plan</h3>
+                        <p class="product-category">🐕 Dog Food Subscription</p>
+                        <p class="product-description">Lean beef, sweet potato, and greens</p>
+                        <div class="subscription-options">
+                            <label class="subscription-option">
+                                <input type="radio" name="beef-freq" value="weekly" checked>
+                                <span class="option-label">
+                                    <strong>Weekly</strong>
+                                    <span class="option-price">$14.99/week</span>
+                                </span>
+                            </label>
+                            <label class="subscription-option">
+                                <input type="radio" name="beef-freq" value="monthly">
+                                <span class="option-label">
+                                    <strong>Monthly</strong>
+                                    <span class="option-price">$52.99/month</span>
+                                </span>
+                            </label>
+                        </div>
+                        <button class="btn-add-cart"
+                            data-product='{"id": 2, "name": "Beef & Sweet Potato Plan", "price": 14.99, "frequency": "weekly", "type": "subscription", "category": "dog"}'>Subscribe
+                            Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card subscription-card" data-category="dog">
+                    <div class="subscription-badge">Subscription</div>
+                    <div class="product-image dog-meal-3"></div>
+                    <div class="product-info">
+                        <h3>Turkey & Quinoa Plan</h3>
+                        <p class="product-category">🐕 Dog Food Subscription</p>
+                        <p class="product-description">Ground turkey, quinoa, and carrots</p>
+                        <div class="subscription-options">
+                            <label class="subscription-option">
+                                <input type="radio" name="turkey-dog-freq" value="weekly" checked>
+                                <span class="option-label">
+                                    <strong>Weekly</strong>
+                                    <span class="option-price">$13.99/week</span>
+                                </span>
+                            </label>
+                            <label class="subscription-option">
+                                <input type="radio" name="turkey-dog-freq" value="monthly">
+                                <span class="option-label">
+                                    <strong>Monthly</strong>
+                                    <span class="option-price">$49.99/month</span>
+                                </span>
+                            </label>
+                        </div>
+                        <button class="btn-add-cart"
+                            data-product='{"id": 3, "name": "Turkey & Quinoa Plan", "price": 13.99, "frequency": "weekly", "type": "subscription", "category": "dog"}'>Subscribe
+                            Now</button>
+                    </div>
+                </div>
+
+                <!-- Cat Subscription Plans -->
+                <div class="product-card subscription-card" data-category="cat">
+                    <div class="subscription-badge">Subscription</div>
+                    <div class="product-image cat-meal-1"></div>
+                    <div class="product-info">
+                        <h3>Salmon Delight Plan</h3>
+                        <p class="product-category">🐱 Cat Food Subscription</p>
+                        <p class="product-description">Fresh salmon, rice, and vegetables</p>
+                        <div class="subscription-options">
+                            <label class="subscription-option">
+                                <input type="radio" name="salmon-freq" value="weekly" checked>
+                                <span class="option-label">
+                                    <strong>Weekly</strong>
+                                    <span class="option-price">$10.99/week</span>
+                                </span>
+                            </label>
+                            <label class="subscription-option">
+                                <input type="radio" name="salmon-freq" value="monthly">
+                                <span class="option-label">
+                                    <strong>Monthly</strong>
+                                    <span class="option-price">$38.99/month</span>
+                                </span>
+                            </label>
+                        </div>
+                        <button class="btn-add-cart"
+                            data-product='{"id": 4, "name": "Salmon Delight Plan", "price": 10.99, "frequency": "weekly", "type": "subscription", "category": "cat"}'>Subscribe
+                            Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card subscription-card" data-category="cat">
+                    <div class="subscription-badge">Subscription</div>
+                    <div class="product-image cat-meal-2"></div>
+                    <div class="product-info">
+                        <h3>Tuna & Chicken Plan</h3>
+                        <p class="product-category">🐱 Cat Food Subscription</p>
+                        <p class="product-description">Tuna, chicken, and essential nutrients</p>
+                        <div class="subscription-options">
+                            <label class="subscription-option">
+                                <input type="radio" name="tuna-freq" value="weekly" checked>
+                                <span class="option-label">
+                                    <strong>Weekly</strong>
+                                    <span class="option-price">$9.99/week</span>
+                                </span>
+                            </label>
+                            <label class="subscription-option">
+                                <input type="radio" name="tuna-freq" value="monthly">
+                                <span class="option-label">
+                                    <strong>Monthly</strong>
+                                    <span class="option-price">$35.99/month</span>
+                                </span>
+                            </label>
+                        </div>
+                        <button class="btn-add-cart"
+                            data-product='{"id": 5, "name": "Tuna & Chicken Plan", "price": 9.99, "frequency": "weekly", "type": "subscription", "category": "cat"}'>Subscribe
+                            Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card subscription-card" data-category="cat">
+                    <div class="subscription-badge">Subscription</div>
+                    <div class="product-image cat-meal-3"></div>
+                    <div class="product-info">
+                        <h3>Turkey Feast Plan</h3>
+                        <p class="product-category">🐱 Cat Food Subscription</p>
+                        <p class="product-description">Premium turkey with vitamins</p>
+                        <div class="subscription-options">
+                            <label class="subscription-option">
+                                <input type="radio" name="turkey-cat-freq" value="weekly" checked>
+                                <span class="option-label">
+                                    <strong>Weekly</strong>
+                                    <span class="option-price">$11.99/week</span>
+                                </span>
+                            </label>
+                            <label class="subscription-option">
+                                <input type="radio" name="turkey-cat-freq" value="monthly">
+                                <span class="option-label">
+                                    <strong>Monthly</strong>
+                                    <span class="option-price">$42.99/month</span>
+                                </span>
+                            </label>
+                        </div>
+                        <button class="btn-add-cart"
+                            data-product='{"id": 6, "name": "Turkey Feast Plan", "price": 11.99, "frequency": "weekly", "type": "subscription", "category": "cat"}'>Subscribe
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Celebrations Section -->
+    <section id="birthday" class="birthday">
+        <div class="container">
+            <h2 class="section-title">Birthday Celebrations</h2>
+            <p class="section-subtitle">Make your pet's special day unforgettable!</p>
+            <div class="birthday-grid">
+                <div class="birthday-card">
+                    <div class="birthday-image party-basic"></div>
+                    <div class="birthday-info">
+                        <h3>Basic Party Package</h3>
+                        <ul class="package-features">
+                            <li>🎈 Party decorations</li>
+                            <li>🎁 Gift bag with treats</li>
+                            <li>📸 Photo props</li>
+                            <li>🎉 Party hat</li>
+                        </ul>
+                        <div class="product-footer">
+                            <span class="product-price">$49.99</span>
+                            <button class="btn-add-cart"
+                                data-product='{"id": 7, "name": "Basic Party Package", "price": 49.99, "category": "party"}'>Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="birthday-card featured">
+                    <div class="badge">Most Popular</div>
+                    <div class="birthday-image party-deluxe"></div>
+                    <div class="birthday-info">
+                        <h3>Deluxe Party Package</h3>
+                        <ul class="package-features">
+                            <li>🎈 Premium decorations</li>
+                            <li>🎂 Birthday cake included</li>
+                            <li>🎁 Deluxe gift bag</li>
+                            <li>📸 Professional photo props</li>
+                            <li>🎵 Party music playlist</li>
+                            <li>🎊 Party favors for guests</li>
+                        </ul>
+                        <div class="product-footer">
+                            <span class="product-price">$99.99</span>
+                            <button class="btn-add-cart"
+                                data-product='{"id": 8, "name": "Deluxe Party Package", "price": 99.99, "category": "party"}'>Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="birthday-card">
+                    <div class="birthday-image party-premium"></div>
+                    <div class="birthday-info">
+                        <h3>Premium Party Package</h3>
+                        <ul class="package-features">
+                            <li>🎈 Luxury decorations</li>
+                            <li>🎂 Custom birthday cake</li>
+                            <li>🎁 Premium gift bag</li>
+                            <li>📸 Professional photography</li>
+                            <li>🎵 DJ service</li>
+                            <li>🎊 Exclusive party favors</li>
+                            <li>🍽️ Catering for pets</li>
+                        </ul>
+                        <div class="product-footer">
+                            <span class="product-price">$199.99</span>
+                            <button class="btn-add-cart"
+                                data-product='{"id": 9, "name": "Premium Party Package", "price": 199.99, "category": "party"}'>Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pet Cakes Section -->
+    <section id="cakes" class="cakes">
+        <div class="container">
+            <h2 class="section-title">Specialty Pet Cakes</h2>
+            <p class="section-subtitle">Delicious, pet-safe cakes for every celebration</p>
+            <div class="cakes-grid">
+                <div class="cake-card">
+                    <div class="cake-image cake-peanut"></div>
+                    <div class="cake-info">
+                        <h3>Peanut Butter Delight</h3>
+                        <p class="product-category">🐕 For Dogs</p>
+                        <p class="product-description">Peanut butter cake with yogurt frosting</p>
+                        <div class="product-footer">
+                            <span class="product-price">$34.99</span>
+                            <button class="btn-add-cart"
+                                data-product='{"id": 10, "name": "Peanut Butter Delight Cake", "price": 34.99, "category": "cake"}'>Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cake-card">
+                    <div class="cake-image cake-carrot"></div>
+                    <div class="cake-info">
+                        <h3>Carrot & Banana Cake</h3>
+                        <p class="product-category">🐕 For Dogs</p>
+                        <p class="product-description">Healthy carrot cake with cream cheese</p>
+                        <div class="product-footer">
+                            <span class="product-price">$32.99</span>
+                            <button class="btn-add-cart"
+                                data-product='{"id": 11, "name": "Carrot & Banana Cake", "price": 32.99, "category": "cake"}'>Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cake-card">
+                    <div class="cake-image cake-tuna"></div>
+                    <div class="cake-info">
+                        <h3>Tuna Tower</h3>
+                        <p class="product-category">🐱 For Cats</p>
+                        <p class="product-description">Savory tuna cake with cream cheese</p>
+                        <div class="product-footer">
+                            <span class="product-price">$29.99</span>
+                            <button class="btn-add-cart"
+                                data-product='{"id": 12, "name": "Tuna Tower Cake", "price": 29.99, "category": "cake"}'>Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cake-card">
+                    <div class="cake-image cake-salmon"></div>
+                    <div class="cake-info">
+                        <h3>Salmon Supreme</h3>
+                        <p class="product-category">🐱 For Cats</p>
+                        <p class="product-description">Premium salmon cake with garnish</p>
+                        <div class="product-footer">
+                            <span class="product-price">$31.99</span>
+                            <button class="btn-add-cart"
+                                data-product='{"id": 13, "name": "Salmon Supreme Cake", "price": 31.99, "category": "cake"}'>Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Treat Your Pet?</h2>
+            <p>Join thousands of happy pet parents who trust Pawlicious</p>
+            <a href="#products" class="btn btn-primary">Start Shopping</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="assets/logo.png" alt="Pawlicious Logo" class="footer-logo">
+                    <p>Personalized meals and celebrations for your beloved pets</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#birthday">Celebrations</a></li>
+                        <li><a href="#cakes">Cakes</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📧 info@pawlicious.com</li>
+                        <li>📞 +1 (555) PAW-LICIOUS</li>
+                        <li>📍 123 Pet Street, Animal City</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pawlicious. All rights reserved. Made with ❤️ for pets.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-checkout">Checkout</button>
+        </div>
+    </div>
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
